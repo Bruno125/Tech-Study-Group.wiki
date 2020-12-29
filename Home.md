@@ -18,6 +18,10 @@ Send me a DM in Twitter (@brunoaybarg) or Github (@bruno125) to include you in t
 
 Except for being respectful, nothing here is set in stone. Feel free to suggest changes!
 
+## Sessions
+
+- [Session #0](https://github.com/Bruno125/Tech-Study-Group/wiki/Session-%230)
+
 ## Code of Conduct
 
 Although this is just a small study group, and not really a huge dev community, we still expect everyone participating in the study group to be respectful with each other. We adopt [Ubuntu's Code Of Conduct](https://ubuntu.com/community/code-of-conduct). In summary, make sure to:
