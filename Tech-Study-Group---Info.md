@@ -1,5 +1,3 @@
-# Tech Study Group
-
 ## Motivation
 
 Share our progress regarding absolutely any tech topic that we're currently studying. Could be related to what we do on a daily basis, or could be something completely new.
