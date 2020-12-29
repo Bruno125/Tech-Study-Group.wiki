@@ -1,5 +1,3 @@
-# Session #0
-
 In the initial session we will:
 - Briefly explain the motivation and guidelines of the study group.
 - Get to know each other.
