@@ -35,7 +35,7 @@ It would be ideal if everyone attends this initial session (i'll try to record i
 | Dinorah Tovar | [dinorahto](https://github.com/dinorahto) | [@DDinorahtovar](https://twitter.com/DDinorahtovar) |
 | Gianfranco Monzon | [gianfrancoms](https://github.com/gianfrancoms) | [@gianfrancoms](https://twitter.com/gianfrancoms) |
 | Oscar Sequeiros | [OscarSequeiros](https://github.com/OscarSequeiros) | [@OSequeirosS](https://twitter.com/OSequeirosS) |
-| Andrea Miranda |  | [@amirandapiera](https://twitter.com/amirandapiera) |
+| Andrea Miranda | [andreamiranda019](https://github.com/andreamiranda019) | [@amirandapiera](https://twitter.com/amirandapiera) |
 | Raul Guzman | [RaulitoGC](https://github.com/RaulitoGC) | [@rguzman66](https://twitter.com/rguzman66) |
 | Manuela Flores | [ManuelaFlores](https://github.com/ManuelaFlores) | [@manuflowers_](https://twitter.com/manuflowers_) |
 | Enzo Lizama | [enzoftware](https://github.com/enzoftware) | [@enzoftware](https://twitter.com/enzoftware) |
