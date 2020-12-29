@@ -8,7 +8,7 @@ Send me a DM in Twitter (@brunoaybarg) or Github (@bruno125) to include you in t
 
 ## Rules
 
-- Everyone gets a chance to expose their topic at least once per month. Dates to be defined.
+- Everyone gets a chance to expose their topic at least once per month.
 - Ideally, you should define your topic at the beginning of the month, so that you can keep focused and a have a specific goal. But of course, you're free to change it if you want to.
 - It doesn't matter if someone else is studying the same topic. That's actually even better, there's more chance to discuss!
 - Unlike meetups, we don't need a super polished presentation. Share your learnings with us, in whatever way you want. You can show half-baked slides, in-progress article, raw speech, etc. Up to you!
