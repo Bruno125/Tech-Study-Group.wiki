@@ -1,4 +1,4 @@
-In the initial session we will:
+In this session we will:
 - Briefly explain the motivation and guidelines of the study group.
 - Get to know each other.
 
@@ -8,7 +8,7 @@ Each one of you will introduce yourselves (up to 3 mins each), and answer the fo
 2. Is this something that you're just starting to learn? Or do you already have experience with it, and want to take it to the next level?
 3. Do you need any kind of mentoring / guiding? No promise, but we'll do our best to connect you with a mentor if you need it.
 
-After introducing ourselves, the moderator will make a small demo of what we will be doing on the upcoming sessions.
+After introducing ourselves, the moderator will make a small demo of what we will be doing in the upcoming sessions.
 
 ## 📅 When?
 
@@ -23,7 +23,7 @@ Please let me know if you think we should use another platform.
 
 ## 👥 Participants
 
-It would be ideal if everyone attends this initial session. In later sessions we may split into groups.
+It would be ideal if everyone attends this initial session (i'll try to record it just in case). In later sessions we may split into groups.
 
 | Name | Github | Twitter |
 | --- | --- | --- |
@@ -39,3 +39,5 @@ It would be ideal if everyone attends this initial session. In later sessions we
 | Raul Guzman | [RaulitoGC](https://github.com/RaulitoGC) | [@rguzman66](https://twitter.com/rguzman66) |
 | Manuela Flores | [ManuelaFlores](https://github.com/ManuelaFlores) | [@manuflowers_](https://twitter.com/manuflowers_) |
 | Enzo Lizama | [enzoftware](https://github.com/enzoftware) | [@enzoftware](https://twitter.com/enzoftware) |
+| Willy Estrada | - | [@westrada91](https://twitter.com/westrada91) |
+| Armando Picon | [DevPicon](https://github.com/DevPicon) | [@DevPicon](https://twitter.com/DevPicon) |
