@@ -1,10 +1,14 @@
 # Tech Study Group
 
-### Motivation
+## Motivation
 
 Share our progress regarding absolutely any tech topic that we're currently studying. Could be related to what we do on a daily basis, or could be something completely new.
 
-### Rules
+## How to join?
+
+Send me a DM in Twitter (@brunoaybarg) or Github (@bruno125) to include you in the group.
+
+## Rules
 
 - Everyone gets a chance to expose their topic at least once per month. Dates to be defined.
 - Ideally, you should define your topic at the beginning of the month, so that you can keep focused and a have a specific goal. But of course, you're free to change it if you want to.
@@ -16,6 +20,9 @@ Share our progress regarding absolutely any tech topic that we're currently stud
 
 Except for being respectful, nothing here is set in stone. Feel free to suggest changes!
 
-### How to join?
+## Code of Conduct
 
-Send me a DM in Twitter (@brunoaybarg) or Github (@bruno125) to include you in the group.
+Although this is just a small study group, and not really a huge dev community, we still expect everyone participating in the study group to be respectful with each other. We adopt [Ubuntu's Code Of Conduct](https://ubuntu.com/community/code-of-conduct). In summary, make sure to:
+
+- Be respectful with each other. No discrimination of _any_ kind, no gaslighting, no mansplaining, etc.
+- Remember that absolutely everyone here (regardless of their years of experience) is trying to learn something new. We're here to encourage each other, not to step on someone else's feet.
